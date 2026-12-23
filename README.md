@@ -148,8 +148,9 @@ The project includes a consolidated financial dashboard presenting four importan
 
 ### Mutual Fund Industry Dashboard
 
-![Mutual Fund Financial Dashboard](outputs/finance_dashboard.png)
+![Mutual Fund Financial Dashboard](finance_dashboard.png)
 
+![Mutual Fund Financial Dashboard](portfolio_dashboard_seaborn.png)
 ### Dashboard Components
 
 | Visualisation | Purpose |
