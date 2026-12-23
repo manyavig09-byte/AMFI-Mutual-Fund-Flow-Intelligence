@@ -215,23 +215,3 @@ Potential improvements to the project include:
 
 ---
 
-## 📂 9. Project Structure
-
-```text
-mutual-fund-flow-intelligence/
-│
-├── data/
-│   ├── 2024/
-│   ├── 2025/
-│   └── 2026/
-│
-├── notebooks/
-│   └── MF_Flow_AMFI_Capstone_Lifecycle.ipynb
-│
-├── outputs/
-│   ├── amfi_original_extract.csv
-│   ├── amfi_reviewed.csv
-│   ├── amfi_clean.csv
-│   └── finance_dashboard.png
-│
-└── README.md
