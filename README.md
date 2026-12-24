@@ -3,6 +3,7 @@
 ### Analysing India's Mutual Fund Industry | April 2024 – November 2026
 
 [![Open In Collab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/manyavig09-byte/amfi-mutual-fund-flow-intelligence/blob/main/MF_Flow_AMFI_Capstone_Lifecycle.ipynb)
+[![Google Docs](https://img.shields.io/badge/Live_Capstone-Google_Docs-00a887?style=flat&logo=googledocs)](https://docs.google.com/document/d/1XzraBmy3CBzFZW1OYm_WAU8St5La79-zUZgLhJ-vg3c/edit?usp=sharing)
 
 A Python-based financial analytics project that analyses India's mutual fund industry using monthly reports published by the Association of Mutual Funds in India (AMFI). The project examines investor inflows, redemptions, net fund flows and Assets Under Management (AUM) to understand the key drivers of mutual fund industry growth.
 
